@@ -1,37 +1,29 @@
 # DiabetCare (Python)
 
 Proyecto Final – Programación de Computadoras (UTP, ciclo 2026-2)
-Autor: Reyes Palomino, Angel Jose Fabian (U24202003) · Docente: Italo Tresierra · Sección 19419
+Integrante: Reyes Palomino, Angel Jose Fabian (U24202003) · Docente: Italo Tresierra · Sección 19419
 
-Herramienta **académica y orientativa** (no es un dispositivo médico) que registra pacientes,
-clasifica glucosa, temperatura, presión sistólica y HbA1c por umbrales, analiza series de glucosa
-con NumPy/Matplotlib y compara una regla de alerta estándar frente a una estricta mediante un
-experimento reproducible con datos simulados. Es la reimplementación y ampliación en Python de un
-prototipo previo hecho en C.
-
-## Archivos
 
 | Archivo | Descripción |
-|---|---|
-| `diabetcare.py` | Código fuente completo (funciones modulares, pruebas, experimento, menú). |
-| `README.md` | Este documento. |
-| `resultados_pruebas.csv` | Matriz de 15 pruebas (esperado vs. obtenido). Se genera al ejecutar. |
-| `resultados_experimento_reglas.csv` | Datos crudos del experimento (20 repeticiones). Se genera al ejecutar. |
-| `evolucion_glucosa_diabetcare.png` | Gráfico de la serie de glucosa. Se genera al ejecutar. |
-| `comparacion_reglas_diabetcare.png` | Gráfico de barras del experimento. Se genera al ejecutar. |
+| `diabetcare.py` | Código fuente completo (funciones modulares, pruebas, experimento, menú) |
+| `README.md` | Este documento |
+| `resultados_pruebas.csv` | Matriz de 15 pruebas (esperado vs. obtenido). Se genera al ejecutar |
+| `resultados_experimento_reglas.csv` | Datos crudos del experimento (20 repeticiones). Se genera al ejecutar |
+| `evolucion_glucosa_diabetcare.png` | Gráfico de la serie de glucosa. Se genera al ejecutar |
+| `comparacion_reglas_diabetcare.png` | Gráfico de barras del experimento. Se genera al ejecutar |
 
 ## Requisitos
 
-- Python 3.10 o superior (probado con Python 3.12.7).
-- Librerías: `numpy` y `matplotlib`.
+- Python 3.10 o superior (probado con Python 3.12.7)
+- Librerías: `numpy` y `matplotlib`
 
 ```bash
 pip install numpy matplotlib
 ```
 
-El resto de módulos (`csv`, `hashlib`, `math`, `time`, `getpass`) vienen con Python.
+El resto de módulos (`csv`, `hashlib`, `math`, `time`, `getpass`) vienen con Python
 
-## Cómo ejecutar
+Cómo ejecutar
 
 ### Modo demo (por defecto, sin teclado, ~1 segundo)
 
@@ -39,8 +31,8 @@ El resto de módulos (`csv`, `hashlib`, `math`, `time`, `getpass`) vienen con Py
 python diabetcare.py
 ```
 
-Hace, en orden: registra 2 pacientes demo, ejecuta las 15 pruebas, analiza la serie de glucosa
-`[98, 145, 65, 186, 255, 124, 110, 138]`, ejecuta el experimento y muestra los dos gráficos.
+En orden: registra 2 pacientes demo, ejecuta las 15 pruebas, analiza la serie de glucosa
+`[98, 145, 65, 186, 255, 124, 110, 138]`, ejecuta el experimento y muestra los dos gráficos
 Los archivos CSV y PNG se guardan en la carpeta de trabajo.
 
 ### Modo menú (interactivo)
@@ -52,13 +44,13 @@ python -c "import diabetcare; diabetcare.main('menu')"
 ```
 
 Credenciales de demostración: usuario `juan`, contraseña `juanayjuan` (3 intentos máximo).
-El código de miembro para la opción de pago es `123`.
+El código de miembro para la opción de pago es `123`
 
 ### Google Colab
 
 1. Subir `diabetcare.py` al panel de archivos de Colab.
 2. En una celda: `%run diabetcare.py` (modo demo).
-3. Para el menú: `import diabetcare; diabetcare.main("menu")`.
+3. Para el menú: `import diabetcare; diabetcare.main("menu")`
 
 ## Menú principal
 
