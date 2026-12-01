@@ -1,0 +1,16 @@
+n,escenario,entrada,esperado,obtenido,correcto
+1,Normal,"G=105, T=36.6, PA=118, HbA1c=5.8",sin alertas,sin alertas,Sí
+2,Límite,"G=70, T=38.0, PA=140, HbA1c=7.0",glucosa=DENTRO_DE_RANGO | temperatura=FIEBRE | presion_sis=HIPERTENSION_UMBRAL | hba1c=CONTROL_LIMITE,glucosa=DENTRO_DE_RANGO | temperatura=FIEBRE | presion_sis=HIPERTENSION_UMBRAL | hba1c=CONTROL_LIMITE,Sí
+3,Hipoglucemia,G=58,glucosa=HIPOGLUCEMIA,glucosa=HIPOGLUCEMIA,Sí
+4,Hiperglucemia severa,"G=275, T=38.3, PA=152, HbA1c=8.6",glucosa=HIPERGLUCEMIA_SEVERA,glucosa=HIPERGLUCEMIA_SEVERA,Sí
+5,Decisión distinta,G=58 vs G=275,acciones distintas,acciones distintas,Sí
+6,Entrada inválida (texto),'abc' como edad,ValueError,ValueError,Sí
+7,Entrada inválida (nan),'nan' como peso,ValueError,ValueError,Sí
+8,Fuera de rango,-5 como peso,ValueError,ValueError,Sí
+9,Coma decimal,"'70,5' como glucosa",70.5,70.5,Sí
+10,Sensor devuelve cero,G=0,ValueError,ValueError,Sí
+11,IMC,"72 kg, 1.70 m","(24.91, 'Normopeso')","(24.91, 'Normopeso')",Sí
+12,Pago inválido,0 pacientes,ValueError,ValueError,Sí
+13,Miembro código malo,"2 pacientes, código 999",autorizado=False,autorizado=False,Sí
+14,Miembro código válido,"2 pacientes, código 123",total=320.8,total=320.8,Sí
+15,Comparación de reglas,"G=150, T=36.7, PA=134, HbA1c=6.8","estandar=1, estricta=2","estandar=1, estricta=2",Sí
